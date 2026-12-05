@@ -1,4 +1,8 @@
-# 🌋 Vulkan Starter App
+# 🌋 Лабораторные работы по Vulkan
+
+## Отчёты
+
+Отчёты находятся в папке `docs`
 
 ## Getting started
 
